@@ -1,0 +1,110 @@
+
+    
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+         .her {
+            min-height: 400px;
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.6),
+                rgba(0, 0, 0, 0.6)
+            ),
+            url("images/ams1.jpg") no-repeat center center;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            color: white;
+        } 
+
+        .her h1 {
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .product-card {
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: #212529;
+            color: white;
+        }
+
+
+
+
+
+        /* NovaCraft custom styles */
+body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+
+.hero-section {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0ea5e9 100%);
+  min-height: 88vh;
+}
+.hero-img { border: 5px solid rgba(255,255,255,.25); }
+
+.page-header {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+.icon-circle {
+  width: 70px; height: 70px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+}
+.service-card { transition: transform .25s, box-shadow .25s; }
+.service-card:hover { transform: translateY(-6px); box-shadow: 0 1rem 2rem rgba(0,0,0,.12)!important; }
+
+.check-icon {
+  width: 32px; height: 32px; flex: 0 0 32px;
+  background: #198754; color: #fff;
+  border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+}
+
+.project-card img { height: 210px; object-fit: cover; }
+.project-card { transition: transform .25s; overflow: hidden; }
+.project-card:hover { transform: translateY(-5px); }
+
+.team-card { transition: transform .25s; }
+.team-card:hover { transform: translateY(-6px); }
+.team-img { object-fit: cover; border: 3px solid #ffc107; }
+
+.social-btn {
+  width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
+  background: #f1f5f9; color: #0f172a; border-radius: 50%; text-decoration: none;
+}
+.social-btn:hover { background: #ffc107; color: #000; }
+.social-btn-light {
+  width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.12); color: #fff; border-radius: 50%; text-decoration: none;
+}
+.social-btn-light:hover { background: #ffc107; color: #000; }
+
+.footer-link { color: rgba(255,255,255,.6); text-decoration: none; }
+.footer-link:hover { color: #ffc107; }
+
+.timeline { list-style: none; padding-left: 0; position: relative; }
+.timeline li {
+  border-left: 3px solid #0d6efd; padding: 0 0 1.5rem 1.2rem;
+  margin-left: .5rem; position: relative;
+}
+.timeline li::before {
+  content: ''; position: absolute; left: -9px; top: 2px;
+  width: 14px; height: 14px; background: #ffc107; border-radius: 50%;
+}
+
+.navbar .nav-link.active { color: #ffc107 !important; font-weight: 600; }
+
+  

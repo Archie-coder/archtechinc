@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arch-Tech Inc</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+   <link rel="stylesheet" type="text/css" href="./static/style.css">
+</head>
+<body>
+{% comment %} 
+    <header class="bg-secondary text-white text-center py-3">
+        <h1>Welcome to Arch-Tech Inc </h1>
+    </header> {% endcomment %}
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>Arch-Tech Inc</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="{% url "home" %}">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url "about" %}">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="{% url "project" %}">Our Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url "contact" %}">Contact Us</a></li>
+       
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header text-white text-center">
+  <div class="container py-5">
+    <h1 class="fw-bold display-5">Our Projects</h1>
+    <p class="text-white-50"><a href="index.html" class="text-warning text-decoration-none">Home</a> / Our Projects</p>
+    <p class="text-white-50">A selection of websites, apps & branding we've delivered.</p>
+  </div>
+</header>
+
+<section class="py-5">
+  <div class="container">
+    <div class="text-center mb-4">
+      <div class="btn-group flex-wrap" role="group">
+        <button class="btn btn-dark active filter-btn" data-filter="all">All</button>
+        <button class="btn btn-outline-dark filter-btn" data-filter="web">Web</button>
+        <button class="btn btn-outline-dark filter-btn" data-filter="app">App</button>
+        <button class="btn btn-outline-dark filter-btn" data-filter="brand">Branding</button>
+      </div>
+    </div>
+    <div class="row g-4" id="projectGrid">
+      <div class="col-md-6 col-lg-4 project-item" data-category="web">
+        <div class="card border-0 shadow-sm h-100 project-card"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&q=80&auto=format&fit=crop" class="card-img-top" alt=""><div class="card-body"><span class="badge text-bg-primary">Web / E-commerce</span><h5 class="fw-bold mt-2">ShopEase Online Store</h5><p class="text-muted small">WooCommerce store, Razorpay payments, 3x sales growth.</p><button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#p1">View Details</button></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 project-item" data-category="web">
+        <div class="card border-0 shadow-sm h-100 project-card"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80&auto=format&fit=crop" class="card-img-top" alt=""><div class="card-body"><span class="badge text-bg-success">Web / Dashboard</span><h5 class="fw-bold mt-2">FinTrack Analytics</h5><p class="text-muted small">React + Charts dashboard with PDF reports & roles.</p><button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#p2">View Details</button></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 project-item" data-category="app">
+        <div class="card border-0 shadow-sm h-100 project-card"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80&auto=format&fit=crop" class="card-img-top" alt=""><div class="card-body"><span class="badge text-bg-warning">App / Food</span><h5 class="fw-bold mt-2">FoodGo Delivery</h5><p class="text-muted small">Flutter app, live GPS tracking, 50k+ downloads.</p><button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#p3">View Details</button></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 project-item" data-category="brand">
+        <div class="card border-0 shadow-sm h-100 project-card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80&auto=format&fit=crop" class="card-img-top" alt=""><div class="card-body"><span class="badge text-bg-danger">Branding</span><h5 class="fw-bold mt-2">Bloom Skincare Brand</h5><p class="text-muted small">Logo, packaging & Instagram kit for D2C brand.</p><button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#p1">View Details</button></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 project-item" data-category="web">
+        <div class="card border-0 shadow-sm h-100 project-card"><img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80&auto=format&fit=crop" class="card-img-top" alt=""><div class="card-body"><span class="badge text-bg-info">Web / Education</span><h5 class="fw-bold mt-2">LearnUp LMS Portal</h5><p class="text-muted small">Courses, quizzes, certificates & student dashboard.</p><button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#p2">View Details</button></div></div>
+      </div>
+      <div class="col-md-6 col-lg-4 project-item" data-category="app">
+        <div class="card border-0 shadow-sm h-100 project-card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80&auto=format&fit=crop" class="card-img-top" alt=""><div class="card-body"><span class="badge text-bg-dark">App / Fitness</span><h5 class="fw-bold mt-2">FitBuddy Tracker</h5><p class="text-muted small">Workout plans, diet charts & progress tracking.</p><button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#p3">View Details</button></div></div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5 p-4 bg-light rounded-4">
+      <h4 class="fw-bold">Like what you see? Let's build yours next.</h4>
+      <a href="contact.html" class="btn btn-warning fw-semibold mt-2">Start Your Project <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Modals -->
+<div class="modal fade" id="p1" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title fw-bold">ShopEase Online Store</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p><strong>Client:</strong> ShopEase Retail<br><strong>Duration:</strong> 6 weeks<br><strong>Tech:</strong> Bootstrap, WordPress, Razorpay</p><p class="text-muted small">Complete redesign + speed optimisation. Result: 3x sales, 40% faster load time.</p></div></div></div></div>
+<div class="modal fade" id="p2" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title fw-bold">FinTrack Analytics</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p><strong>Client:</strong> FinTrack UK<br><strong>Duration:</strong> 10 weeks<br><strong>Tech:</strong> React, Bootstrap, Node.js</p><p class="text-muted small">Real-time charts, role-based access, exportable reports.</p></div></div></div></div>
+<div class="modal fade" id="p3" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title fw-bold">FoodGo Delivery App</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p><strong>Client:</strong> FoodGo<br><strong>Duration:</strong> 12 weeks<br><strong>Tech:</strong> Flutter, Firebase</p><p class="text-muted small">50k+ downloads, 4.8★ rating on Play Store.</p></div></div></div></div>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4"><h5 class="fw-bold"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>Arch-Tech Inc </h5><p class="text-white-50 small">
+        We create modern websites, apps and brands that help businesses grow.
+
+      </p><div class="d-flex gap-2"><a href="https://www.facebook.com/Archie Sehkro" class="social-btn-light"><i class="bi bi-facebook"></i></a><a href="https://www.instagram.com/prettyboyarchie" class="social-btn-light"><i class="bi bi-instagram">
+
+      </i></a><a href="https://www.linkedin.com/in/archie-m-sehkro-a85984184" class="social-btn-light"><i class="bi bi-linkedin"></i></a><a href="https://www.youtube.com/@archiemsehkro2465
+" class="social-btn-light"><i class="bi bi-youtube"></i></a></div></div>
+      <div class="col-md-2"><h6 class="fw-bold">Quick Links</h6><ul class="list-unstyled small"><li><a href="{% url "home" %}" class="footer-link">Home</a></li><li><a href="{% url "about" %}" class="footer-link">
+        About Us</a></li><li><a href="{% url "project" %}" class="footer-link">Our Projects</a></li><li><a href="{% url "contact" %}" class="footer-link">Contact Us</a></li></ul></div>
+      <div class="col-md-3"><h6 class="fw-bold">Services</h6><ul class="list-unstyled small text-white-50"><li>Web Development</li><li>App Development</li><li>Graphic Design
+
+      </li><li>Digital Marketing</li></ul></div>
+      <div class="col-md-3"><h6 class="fw-bold">Contact</h6><p class="small text-white-50 mb-1"><i class="bi bi-geo-alt me-2">
+        
+      </i>Paynesville City - Liberia</p><p class="small text-white-50 mb-1"><i class="bi bi-telephone me-2"></i>+23181720726</p><p class="small text-white-50"><i class="bi bi-envelope me-2"></i>archiesehkro@gmail.com</p></div>
+    </div>
+    <hr class="border-secondary"><p class="text-center small text-white-50 mb-0">© 2026 Arch-Tech Inc. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Simple filter
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>{b.classList.remove('active','btn-dark');b.classList.add('btn-outline-dark')});
+    btn.classList.add('active','btn-dark');btn.classList.remove('btn-outline-dark');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.project-item').forEach(item=>{
+      item.style.display=(f==='all'||item.dataset.category===f)?'':'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
